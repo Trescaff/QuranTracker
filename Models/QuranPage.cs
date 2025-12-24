@@ -4,14 +4,14 @@ namespace QuranTracker.Models
     {
         public int PageNumber { get; set; }
         public string SurahName { get; set; } = "";
-        public DateTime LastReviewed { get; set; }
+        public DateTime? LastReviewed { get; set; }
 
         public int DaysSinceLastReviewed()
         {
             if (LastReviewed == null)
                 return -1;
 
-            return (DateTime.Now - LastReviewed).Days;
+            return (DateTime.Now - LastReviewed.Value).Days;
         }
     }
 }

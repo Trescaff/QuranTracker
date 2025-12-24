@@ -1,4 +1,4 @@
-using QuranTracker.Services;
+﻿using QuranTracker.Services;
 using QuranTracker.Models;
 
 var tracker = new QuranTrackerService();

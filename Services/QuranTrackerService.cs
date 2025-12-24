@@ -1,7 +1,7 @@
 using System.Text.Json;
-using QuranTrackerApp.Models;
+using QuranTracker.Models;
 
-namespace QuranTracker.Models
+namespace QuranTracker.Services
 {
     public class QuranTrackerService
     {
@@ -21,7 +21,7 @@ namespace QuranTracker.Models
 
         public void Save()
         {
-            var json = JsonSerializer.Serialize(Pages, new JsonSerializerOptions { WriteIndented = true });
+            var json = JsonSerializer.Serialize(QuranPages, new JsonSerializerOptions { WriteIndented = true });
             File.WriteAllText(DataFilePath, json);
         }
 

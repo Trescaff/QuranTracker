@@ -1,0 +1,14 @@
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.AssemblyInfoInputs.cache
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.AssemblyInfo.cs
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.csproj.CoreCompileInputs.cache
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\bin\Debug\net10.0\QuranTracker.exe
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\bin\Debug\net10.0\QuranTracker.deps.json
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\bin\Debug\net10.0\QuranTracker.runtimeconfig.json
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\bin\Debug\net10.0\QuranTracker.dll
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\bin\Debug\net10.0\QuranTracker.pdb
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.dll
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\refint\QuranTracker.dll
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.pdb
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\QuranTracker.genruntimeconfig.cache
+C:\Users\faizc\Desktop\Projects\Murajaah\QuranTracker\obj\Debug\net10.0\ref\QuranTracker.dll
